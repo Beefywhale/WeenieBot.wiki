@@ -2,4 +2,4 @@ WeenieBot has nice and simple commands, nothing too complex, but also nothing **
 
 WeenieBot's Commands:
 
-Hello WeenieBot ---
+Commands List Coming Tomorrow!
