@@ -1,0 +1,2 @@
+Welcome to the WeenieBot wiki! Come here to learn all about WeenieBot's commands!
+WeenieBot is your every-day Discord Bot! Included Features: quotes, quote adding/deleting, Cleverbot integration, Admin whitelist for certain Commands, Adding admins by a person's Discord ID, and more!
