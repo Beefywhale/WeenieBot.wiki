@@ -12,10 +12,10 @@ Than go to the server you chose to put your bot on, and verify the bot is there 
 
 Moving on, you need to go into Discord, right-click your name and click "Copy ID". 
 ![](https://github.com/Beefywhale/WeenieBot/blob/master/Screenshot_CopyID.jpg "Copy ID")
-than open `WeenieBot.py`, and towards the top of the file, you will see `admin = [""]` paste your ClientID in-between those double-quotes. Then go back to [This Link](https://discordapp.com/developers/applications/me#top)
+than open `adminweenie.json`, and towards the top of the file, you will see `[""]` paste your ClientID in-between those double-quotes. Then go back to [This Link](https://discordapp.com/developers/applications/me#top)
 got to your bot/application, and click "Token: click to reveal.". Copy your bot's token (note: NEVER tell anyone your bot token, they could take over your bot!) 
 
-Now go back into WeenieBot.py, scroll ALL the way down until you find `client.run('Your-Bot-Token-Here!')` paste your bot's Token in-between the single-quotes, now just save and exit WeenieBot.py! Good Job :+1: you are almost done!
+Now go into WeenieBot.py, scroll ALL the way down until you find `client.run('Your-Bot-Token-Here!')` paste your bot's Token in-between the single-quotes, now just save and exit WeenieBot.py! Good Job :+1: you are almost done!
 
 Time to run the bot. just run the command `python3 WeenieBot.py`. Thats it!
 
