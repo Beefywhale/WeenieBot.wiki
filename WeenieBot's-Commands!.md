@@ -6,7 +6,7 @@ WeenieBot's Commands:
 
 !quote <number> --- displays a quote corresponding to the number.
 
-!quoteadd --- type "!quoteadd" press enter, then the next message you send will be the next quote.(note: this is an admin only command)
+!quoteadd --- type "!quoteadd" press enter, then the next message you send will be the next quote.(note: this is an admin only command)  (note: make sure quotes start at, 0 not 1)
 
 !delquote <number> --- deletes quote corresponding to the number.(note: this is an admin only command)
 
