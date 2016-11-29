@@ -15,9 +15,9 @@ WeenieBot's Commands:
 !messages --- displays how many messages you have sent in the channel you are currently in. (note: might take awhile to count)
 
 !admintest --- displays if you are an admin!
-!deladmin <id> --- deletes admin by a persons ID.(note: this is an admin only command)
+!deladmin <name> --- deletes admin by a person's name.(note: this is an admin only command)
 
-!addadmin --- type "!addadmin" press enter, then the next message you send needs to be the person's ID you are trying to add.(note: this is an admin only command)
+!addadmin --- type "!addadmin" press enter, then the next message you send needs to be the person's name you are trying to add.(note: this is an admin only command)
 
 !purge --- deletes "all" messages from the channel you type the command in.(note: this is an admin only command)
 hello WeenieBot --- greeting message!
