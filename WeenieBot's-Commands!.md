@@ -2,6 +2,12 @@ WeenieBot has nice and simple commands, nothing too complex, but also nothing **
 
 WeenieBot's Commands:
 
+!pokemon --- displays a random pokemon :smile:
+
+!pokemon <number/name> --- display's pokemon from the pokedex corresponding to the name or number you put!
+
+!google <search> ---searches google for whatever you put after `!google `
+
 !quote --- displays a random quote.
 
 !quote <number> --- displays a quote corresponding to the number.
