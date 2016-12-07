@@ -2,7 +2,7 @@ First of all, I am thankful that you are considering using my bot :smile:.
 
 the First step in creating your bot is going to [This Link](https://discordapp.com/developers/applications/me#top)
 and creating an application. After that you're going to wanna click "Create Bot User": 
-![](https://github.com/Beefywhale/WeenieBot/blob/master/Screenshot_CreateBotUser.jpg "Create Bot As User")
+![](https://github.com/Beefywhale/WeenieBot/tree/master/screenshots/Screenshot_CreateBotUser.jpg "Create Bot As User")
 Keep that page open, we will need it later :smile:.
 
 Now download WeenieBot-master.zip, un-zip it, and run `python3 -m pip install -U -r requirements.txt`. This Will install everything needed for WeenieBot to run. Next we need to add WeenieBot to your Discord Channel. to do that copy your application's/Bot's Client ID, get your Client ID from the link I showed you earlier.Now go-to this link:
