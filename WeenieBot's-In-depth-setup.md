@@ -16,7 +16,7 @@ got to your bot/application, and click "Token: click to reveal.". Copy your bot'
 
 Now go into botToken.py located in modules folder, scroll ALL the way down until you find `token = 'Your-Bot-Token-Here!'` paste your bot's Token in-between the single-quotes, now just save and exit WeenieBot.py! Good Job :+1: you are almost done!
 
-Time to run the bot. just run the command `python3 WeenieBot.py`. Thats it!
+Time to run the bot. just run the command `python WeenieBot.py`. Thats it!
 
 For more info on commands, use the !help command once the bot is up and running! If you have any questions, or need help. Feel Free to ask!
 
