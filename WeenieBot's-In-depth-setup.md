@@ -10,8 +10,10 @@ Now download WeenieBot-master.zip, un-zip it, and run `python3 -m pip install -U
 
 Than go to the server you chose to put your bot on, and verify the bot is there (note: the bot should be offline, not online at this moment). Now give your bot a Special role, and give it *FULL* permissions, **everything** (note: if Bot is not given all permissions then some of the commands will NOT work). Make sure you've check-marked *All* the permissions! If you do not know how to add a role visit [This Link](https://support.discordapp.com/hc/en-us/articles/206029707-How-do-I-set-up-Permissions-)
 
-Moving on, you need to go into Discord, find your name and copy it **important** your USERNAME not nickname! 
-than open `adminweenie.json`, and towards the top of the file, you will see `[""]` paste your name in-between those double-quotes, now open prefix.json, paste your name in the quotes at Your-Discord-Name-Here `"bot_owner": "Your-Discord-Name-Here"`, save and exit. Then go back to [This Link](https://discordapp.com/developers/applications/me#top)
+Just a heads up a discriminator is the `#number` that comes after your discord username, that is 4 digits long(EX: beefywhale#5424)
+
+Moving on, you need to go into Discord, find your name+#discriminator and copy it **important** your USERNAME+#discriminator not nickname! 
+than open `adminweenie.json`, and towards the top of the file, you will see `[""]` paste your name+#discriminator in-between those double-quotes, now open prefix.json, paste your name in the quotes at Your-Discord-Name-Here `"bot_owner": "Your-Discord-Name-Here"`, save and exit. Then go back to [This Link](https://discordapp.com/developers/applications/me#top)
 got to your bot/application, and click "Token: click to reveal.". Copy your bot's token (note: NEVER tell anyone your bot token, they could take over your bot!) 
 
 Now go into botToken.py located in modules folder, scroll ALL the way down until you find `token = 'Your-Bot-Token-Here!'` paste your bot's Token in-between the single-quotes, now just save and exit WeenieBot.py! Good Job :+1: you are almost done!
